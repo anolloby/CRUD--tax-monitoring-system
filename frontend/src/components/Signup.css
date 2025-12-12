@@ -1,0 +1,136 @@
+.signup-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url('../assets/pic2.jpg') no-repeat center center fixed;
+    background-size: cover;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+  }
+  
+  .signup-title {
+    position: absolute;
+    left: 8%;
+    top: 10%;
+    font-size: 40px;
+    font-weight: 900;
+    color: rgb(255, 255, 255);
+    animation: fadeIn 1s ease-out;
+    z-index: 10;
+    text-shadow: 2px 2px 5px rgb(4, 25, 121);
+    font-family: Arial, sans-serif;
+  }
+  
+  .signup-info {
+    color: rgb(228, 228, 228);
+    margin-left: 85px;
+    margin-top: -190px;
+    margin-right: 100px;
+    font-size: 20px;
+    font-weight: bold;
+    animation: fadeIn 1.5s ease-out;
+  }
+  
+  .signup-box {
+    background: rgba(208, 209, 212, 0.452);
+    padding: 20px;
+    border-radius: 8px;
+    margin-right: 60px;
+    margin-left: 0px;
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    animation: fadeIn 1.5s ease-out;
+  }
+  
+  .signup-heading {
+    font-weight: bold;
+    color: rgb(6, 28, 51);
+  }
+  
+  .input-group {
+    margin-bottom: 0px;
+    text-align: left;
+  }
+  
+  .input-container {
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    position: relative;
+  }
+  
+  .icon {
+    margin-right: 10px;
+    font-size: 18px;
+    color: rgb(14, 0, 92);
+  }
+  
+  .input-field {
+    width: 90%;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+  }
+  
+  .select-field {
+    width: 90%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+  }
+  
+  .toggle-icon {
+    position: absolute;
+    right: 10px;
+    cursor: pointer;
+    color: rgb(8, 7, 7);
+    font-size: 18px;
+    margin-right: 20px;
+  }
+  
+  .error-text {
+    color: rgb(185, 0, 0);
+    margin-bottom: 10px;
+    
+  }
+  
+  .success-text {
+    color: green;
+    margin-bottom: 10px;
+    
+  }
+  
+  .signup-link {
+    color: white;
+    font-weight: bold;
+  }
+  
+  .link {
+    color: #000000;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  
+  .signup-button {
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(10, 20, 153);
+    color: rgb(247, 247, 247);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+  
+  .signup-button:hover {
+    background-color: #150aad;
+    transform: scale(1.02);
+  }

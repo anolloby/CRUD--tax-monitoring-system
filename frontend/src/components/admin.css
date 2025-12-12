@@ -1,0 +1,97 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: rgb(102, 22, 22);
+}
+
+.admin-dashboard {
+  padding: 0px;
+  color: rgb(0, 0, 0);
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgb(127, 131, 139);
+  color: rgb(0, 0, 0);
+  margin-top: 20px;
+}
+
+thead {
+  background: #c0b2b2; 
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 12px;
+  text-align: left;
+  position: relative;
+  overflow: hidden;
+  background: rgba(240, 240, 240, 0.8); 
+  transition: background-color 0.3s ease, transform 0.3s ease; 
+}
+
+th:hover, td:hover {
+  background-color: rgba(72, 166, 167, 0.8);
+  color: rgb(37, 24, 24); 
+  transition: transform 0.3s ease-in-out, background-color 0.3s ease-in-out;
+}
+
+
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease; /* Smooth hover effect */
+}
+
+button.approve-btn {
+  background-color: #28a745; 
+  color: white;
+}
+
+button.approve-btn:hover {
+  background-color: #218838; 
+  transform: scale(1.1);
+}
+
+
+button.delete-btn {
+  background-color: #dc3545; 
+  color: white;
+}
+
+button.delete-btn:hover {
+  background-color: #c82333; 
+  transform: scale(1.1); 
+}
+
+.sidebar.light-mode {
+  background: #f8f9fa; 
+  color: #333; 
+  border-right: 1px solid #ddd;
+}
+
+.sidebar.dark-mode {
+  background: rgba(30, 30, 30, 0.9); 
+  color: #f1f1f1; 
+  border-right: 1px solid #555;
+}
+
+.sidebar span:hover {
+  background: rgba(72, 166, 167, 0.8);
+  transform: scale(1.02);
+  transition: 0.3s ease-in-out;
+}
+
+.sidebar .active span {
+  text-decoration: underline;
+}
+
+
+
+
